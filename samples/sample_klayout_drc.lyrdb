@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>Sample KLayout DRC results (synthetic)</description>
+ <original-file/>
+ <generator/>
+ <top-cell>telemetry_top</top-cell>
+ <tags/>
+ <categories>
+  <category>
+   <name>m2.2</name>
+   <description>Metal2 spacing &lt; 0.14um</description>
+  </category>
+  <category>
+   <name>li.3</name>
+   <description>Local interconnect spacing &lt; 0.17um</description>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>telemetry_top</name>
+   <variant/>
+   <references/>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>m2.2</category>
+   <cell>telemetry_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <values>
+    <value>edge-pair: (81.2,50.1;81.2,50.6)|(81.34,50.6;81.34,50.1)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>m2.2</category>
+   <cell>telemetry_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <values>
+    <value>polygon: (81.9,49.8;81.9,50.3;82.04,50.3;82.04,49.8)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>li.3</category>
+   <cell>telemetry_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <values>
+    <value>text: 'a note with no geometry'</value>
+    <value>box: (30,70;30.17,70.4)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>li.3</category>
+   <cell>telemetry_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <values>
+    <value>text: 'text-only marker, skipped'</value>
+   </values>
+  </item>
+ </items>
+</report-database>
